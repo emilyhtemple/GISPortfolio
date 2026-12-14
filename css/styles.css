@@ -11114,3 +11114,9 @@ footer.footer .social-link:hover {
 .portfolio-item {
   position: relative;
 }
+.portfolio-item img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
