@@ -11114,18 +11114,3 @@ footer.footer .social-link:hover {
 .portfolio-item {
   position: relative;
 }
-
-.portfolio-item .caption {
-  position: absolute;
-  top: auto;
-  right: 0;
-  bottom: 0;
-  left: 0;
-  width: 100%;
-  height: auto;
-  justify-content: center;
-  align-items: center;
-  text-align: center;
-  color: #fff;
-  background-color: #0a2a43;
-}
