@@ -11120,3 +11120,6 @@ footer.footer .social-link:hover {
   aspect-ratio: 4 / 3;
   object-fit: cover;
 }
+.callout h2 {
+  text-align: center;
+}
