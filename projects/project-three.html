@@ -13,8 +13,122 @@
         <img src="../assets/img/MiamiPopulationDensity.jpg"
              alt="Project Three"
              class="img-fluid">
+    <p></p>
+    </main>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Miami Population Density by Block</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --text: #1f2328;
+      --muted: #59636e;
+      --accent: #0969da;
+      --surface: #f6f8fa;
+      --border: #d0d7de;
+    }
 
-        <p>Add the project description here.</p>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      max-width: 1100px;
+      margin: 4rem auto;
+      padding: 0 1.5rem;
+      line-height: 1.65;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1rem;
+      margin-bottom: 2rem;
+    }
+
+    h1 {
+      font-size: 1.85rem;
+      margin: 0;
+    }
+
+    h2 {
+      font-size: 1.25rem;
+      margin-top: 2rem;
+      margin-bottom: 0.75rem;
+      color: var(--text);
+    }
+
+    .card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.25rem 1.5rem;
+    }
+
+    ol, ul {
+      margin: 0;
+      padding-left: 1.4rem;
+    }
+
+    li {
+      margin-bottom: 0.65rem;
+    }
+
+    li:last-child {
+      margin-bottom: 0;
+    }
+
+    strong {
+      color: var(--accent);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Population Density Analysis</h1>
+  </header>
+
+  <main>
+    <section>
+      <h2>Objective</h2>
+      <div class="card">
+        <p>
+The map for this assignment required us to confront the modifiable areal unit problem (MAUP) by calculating population density for Miami-Dade county based on both tracts and blocks. Given that blocks are much small smaller in area than tracts, in order to more accurately illustrate the number of people within a block a smaller unit of area must be used. 
+      </p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Skills &amp; Tools Learned</h2>
+      <ul>
+        <li>
+          <strong>Data Interpretation:</strong> Solved data problems by finding lookup table through Miami-Data County site to discern its meaning.
+        </li>
+        <li>
+          <strong>Joins and Relates:</strong> Joined tables with spatial data layers to combine data with identical fields.
+        </li>
+        <li>
+          <strong>Calculate Area:</strong> Created new field in a layer’s attribute table to use the Calculate Geometry tool and find area of each tract/block.
+        </li>
+        <li>
+          <strong>Calculate Field:</strong> Used tool to find density by dividing population by the corresponding tract or block’s area.
+      </ul>
+    </section>
+  </main>
+
+</body>
+</html>
+
+<p></p>
+<p></p>
+<p></p>
+<p></p>
+<p></p>
+<p></p>
         <a href="../index.html#portfolio">Back to portfolio</a>
     </main>
 </body>
